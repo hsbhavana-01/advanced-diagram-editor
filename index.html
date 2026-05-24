@@ -1,0 +1,75 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Advanced Diagram Editor</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="topbar">
+
+  <div class="brand">
+    <div class="logo">D</div>
+
+    <div>
+      <h1>DesignFlow Pro</h1>
+      <p>Professional System Design Canvas</p>
+    </div>
+  </div>
+
+  <div class="toolbar">
+
+    <button id="rectBtn">Rectangle</button>
+    <button id="diamondBtn">Diamond</button>
+
+    <button id="undoBtn">Undo</button>
+    <button id="redoBtn">Redo</button>
+
+    <button id="clearBtn">Clear</button>
+
+    <button id="exportBtn" class="primary">
+      Export PNG
+    </button>
+
+  </div>
+
+</header>
+
+<div class="sidebar">
+
+  <h2>Professional Features</h2>
+
+  <div class="feature-list">
+    <span>✨ Animated UI</span>
+    <span>🧠 Undo / Redo</span>
+    <span>🔍 Mouse Wheel Zoom</span>
+    <span>🖱 Right Click Pan</span>
+    <span>📦 Drag & Drop</span>
+    <span>📐 Snap Grid</span>
+    <span>🔷 Diamond Nodes</span>
+    <span>🔗 Smart Connections</span>
+  </div>
+
+  <div class="hint">
+    Left click = create / drag nodes<br>
+    Right click = pan canvas<br>
+    Mouse wheel = zoom
+  </div>
+
+</div>
+
+<canvas id="canvas"></canvas>
+
+<div class="toast" id="toast">
+  Diagram exported successfully.
+</div>
+
+<script src="js/app.js"></script>
+
+</body>
+</html>
